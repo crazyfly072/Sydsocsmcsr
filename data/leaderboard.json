@@ -1,5 +1,5 @@
 {
- "updated": 1796009222357,
+ "updated": 1796034269090,
  "rows": [
   {
    "name": "crazyfly072",
@@ -25,11 +25,11 @@
    "name": "KnowerMeh",
    "uuid": "47f8c678105c4190a3a6fc8799b54949",
    "uni": "UNSW",
-   "elo": 1391,
-   "tier": "Emerald II",
+   "elo": 1514,
+   "tier": "Diamond I",
    "pbMs": 584484,
-   "avgMs": 890550,
-   "completions": 37
+   "avgMs": 893807,
+   "completions": 41
   },
   {
    "name": "KithyKithKith",
