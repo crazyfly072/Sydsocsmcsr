@@ -1,15 +1,15 @@
 {
- "updated": 1796235839923,
+ "updated": 1796327515063,
  "rows": [
   {
    "name": "crazyfly072",
    "uuid": "f493a0cfc7c841b98178c381c1f44e67",
    "uni": "UNSW",
-   "elo": 1652,
+   "elo": 1718,
    "tier": "Diamond II",
    "pbMs": 562225,
-   "avgMs": 784007,
-   "completions": 100
+   "avgMs": 785250,
+   "completions": 103
   },
   {
    "name": "TitanPlayz",
@@ -25,21 +25,21 @@
    "name": "KnowerMeh",
    "uuid": "47f8c678105c4190a3a6fc8799b54949",
    "uni": "UNSW",
-   "elo": 1514,
+   "elo": 1534,
    "tier": "Diamond I",
    "pbMs": 584484,
-   "avgMs": 893807,
-   "completions": 41
+   "avgMs": 891160,
+   "completions": 42
   },
   {
    "name": "KithyKithKith",
    "uuid": "68a01195761d4fcc9d4a6568e1e344d0",
    "uni": "UNSW",
-   "elo": 810,
+   "elo": 830,
    "tier": "Iron III",
    "pbMs": 1133386,
-   "avgMs": 1686708,
-   "completions": 22
+   "avgMs": 1680361,
+   "completions": 24
   },
   {
    "name": "Olkebex",
@@ -95,11 +95,11 @@
    "name": "Acrozena",
    "uuid": "17e58b7643ca447992e5d8996da4796f",
    "uni": "USYD",
-   "elo": 934,
+   "elo": 926,
    "tier": "Gold I",
    "pbMs": 750600,
-   "avgMs": 1140017,
-   "completions": 97
+   "avgMs": 1138097,
+   "completions": 98
   },
   {
    "name": "jomshh",
