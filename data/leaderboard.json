@@ -1,5 +1,5 @@
 {
- "updated": 1796378781094,
+ "updated": 1796410947935,
  "rows": [
   {
    "name": "crazyfly072",
@@ -95,11 +95,11 @@
    "name": "Acrozena",
    "uuid": "17e58b7643ca447992e5d8996da4796f",
    "uni": "USYD",
-   "elo": 911,
+   "elo": 975,
    "tier": "Gold I",
    "pbMs": 750600,
-   "avgMs": 1135055,
-   "completions": 99
+   "avgMs": 1139968,
+   "completions": 102
   },
   {
    "name": "jomshh",
