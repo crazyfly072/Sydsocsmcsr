@@ -1,5 +1,5 @@
 {
- "updated": 1796544660743,
+ "updated": 1796577205885,
  "rows": [
   {
    "name": "crazyfly072",
@@ -85,21 +85,21 @@
    "name": "Erroot",
    "uuid": "920cbab1e50e4f7ea6b89241d7760820",
    "uni": "UNSW",
-   "elo": 624,
+   "elo": 641,
    "tier": "Iron I",
-   "pbMs": 2261111,
-   "avgMs": 2261111,
-   "completions": 1
+   "pbMs": 1415029,
+   "avgMs": 1838070,
+   "completions": 2
   },
   {
    "name": "Acrozena",
    "uuid": "17e58b7643ca447992e5d8996da4796f",
    "uni": "USYD",
-   "elo": 974,
+   "elo": 990,
    "tier": "Gold I",
    "pbMs": 750600,
-   "avgMs": 1139968,
-   "completions": 102
+   "avgMs": 1144091,
+   "completions": 103
   },
   {
    "name": "jomshh",
