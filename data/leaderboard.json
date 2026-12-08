@@ -1,15 +1,15 @@
 {
- "updated": 1796706457173,
+ "updated": 1796734522559,
  "rows": [
   {
    "name": "crazyfly072",
    "uuid": "f493a0cfc7c841b98178c381c1f44e67",
    "uni": "UNSW",
-   "elo": 1623,
+   "elo": 1603,
    "tier": "Diamond I",
    "pbMs": 562225,
-   "avgMs": 785250,
-   "completions": 103
+   "avgMs": 784270,
+   "completions": 104
   },
   {
    "name": "TitanPlayz",
@@ -45,8 +45,8 @@
    "name": "Olkebex",
    "uuid": "2aff854a53ca47eba848efc56dc1bd68",
    "uni": "USYD",
-   "elo": 1441,
-   "tier": "Emerald III",
+   "elo": 1397,
+   "tier": "Emerald II",
    "pbMs": 488905,
    "avgMs": 810036,
    "completions": 175
@@ -65,11 +65,11 @@
    "name": "KrazEMinecraft",
    "uuid": "71ea936ed70a4d188a1fa637134d1a4b",
    "uni": "UTS",
-   "elo": 1506,
+   "elo": 1527,
    "tier": "Diamond I",
    "pbMs": 589767,
-   "avgMs": 798728,
-   "completions": 102
+   "avgMs": 797349,
+   "completions": 104
   },
   {
    "name": "Turtle575",
@@ -85,8 +85,8 @@
    "name": "Erroot",
    "uuid": "920cbab1e50e4f7ea6b89241d7760820",
    "uni": "UNSW",
-   "elo": 620,
-   "tier": "Iron I",
+   "elo": 579,
+   "tier": "Coal III",
    "pbMs": 1415029,
    "avgMs": 1838070,
    "completions": 2
