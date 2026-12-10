@@ -1,11 +1,11 @@
 {
- "updated": 1796881153845,
+ "updated": 1796904898393,
  "rows": [
   {
    "name": "crazyfly072",
    "uuid": "f493a0cfc7c841b98178c381c1f44e67",
    "uni": "UNSW",
-   "elo": 1572,
+   "elo": 1553,
    "tier": "Diamond I",
    "pbMs": 562225,
    "avgMs": 787075,
@@ -45,11 +45,11 @@
    "name": "Olkebex",
    "uuid": "2aff854a53ca47eba848efc56dc1bd68",
    "uni": "USYD",
-   "elo": 1384,
+   "elo": 1386,
    "tier": "Emerald II",
    "pbMs": 488905,
-   "avgMs": 810640,
-   "completions": 178
+   "avgMs": 811071,
+   "completions": 179
   },
   {
    "name": "aBrayz",
