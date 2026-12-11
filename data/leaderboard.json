@@ -1,15 +1,15 @@
 {
- "updated": 1796937882974,
+ "updated": 1796987133225,
  "rows": [
   {
    "name": "crazyfly072",
    "uuid": "f493a0cfc7c841b98178c381c1f44e67",
    "uni": "UNSW",
-   "elo": 1553,
+   "elo": 1510,
    "tier": "Diamond I",
    "pbMs": 562225,
-   "avgMs": 787075,
-   "completions": 108
+   "avgMs": 785543,
+   "completions": 110
   },
   {
    "name": "TitanPlayz",
