@@ -1,5 +1,5 @@
 {
- "updated": 1797501435426,
+ "updated": 1797524804478,
  "rows": [
   {
    "name": "crazyfly072",
@@ -55,7 +55,7 @@
    "name": "aBrayz",
    "uuid": "13935918adec4d35b7e3c5515d8e719c",
    "uni": "USYD",
-   "elo": 1421,
+   "elo": 1438,
    "tier": "Emerald III",
    "pbMs": 632688,
    "avgMs": 883112,
@@ -95,8 +95,8 @@
    "name": "Acrozena",
    "uuid": "17e58b7643ca447992e5d8996da4796f",
    "uni": "USYD",
-   "elo": 919,
-   "tier": "Gold I",
+   "elo": 899,
+   "tier": "Iron III",
    "pbMs": 750600,
    "avgMs": 1141526,
    "completions": 109
