@@ -1,5 +1,5 @@
 {
- "updated": 1797708199410,
+ "updated": 1797719229503,
  "rows": [
   {
    "name": "crazyfly072",
@@ -45,8 +45,8 @@
    "name": "Olkebex",
    "uuid": "2aff854a53ca47eba848efc56dc1bd68",
    "uni": "USYD",
-   "elo": 1381,
-   "tier": "Emerald II",
+   "elo": 1401,
+   "tier": "Emerald III",
    "pbMs": 488905,
    "avgMs": 810556,
    "completions": 182
