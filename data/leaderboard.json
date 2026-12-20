@@ -1,5 +1,5 @@
 {
- "updated": 1797749520451,
+ "updated": 1797771716290,
  "rows": [
   {
    "name": "crazyfly072",
@@ -55,11 +55,11 @@
    "name": "aBrayz",
    "uuid": "13935918adec4d35b7e3c5515d8e719c",
    "uni": "USYD",
-   "elo": 1438,
+   "elo": 1479,
    "tier": "Emerald III",
    "pbMs": 632688,
-   "avgMs": 883112,
-   "completions": 68
+   "avgMs": 881123,
+   "completions": 72
   },
   {
    "name": "KrazEMinecraft",
