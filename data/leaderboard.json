@@ -1,5 +1,5 @@
 {
- "updated": 1797859233521,
+ "updated": 1797889596571,
  "rows": [
   {
    "name": "crazyfly072",
@@ -45,18 +45,18 @@
    "name": "Olkebex",
    "uuid": "2aff854a53ca47eba848efc56dc1bd68",
    "uni": "USYD",
-   "elo": 1384,
-   "tier": "Emerald II",
+   "elo": 1423,
+   "tier": "Emerald III",
    "pbMs": 488905,
-   "avgMs": 810556,
-   "completions": 182
+   "avgMs": 812959,
+   "completions": 185
   },
   {
    "name": "aBrayz",
    "uuid": "13935918adec4d35b7e3c5515d8e719c",
    "uni": "USYD",
-   "elo": 1420,
-   "tier": "Emerald III",
+   "elo": 1378,
+   "tier": "Emerald II",
    "pbMs": 632688,
    "avgMs": 879214,
    "completions": 73
