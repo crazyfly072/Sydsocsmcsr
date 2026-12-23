@@ -1,15 +1,15 @@
 {
- "updated": 1797993998749,
+ "updated": 1798017287304,
  "rows": [
   {
    "name": "crazyfly072",
    "uuid": "f493a0cfc7c841b98178c381c1f44e67",
    "uni": "UNSW",
-   "elo": 1602,
+   "elo": 1604,
    "tier": "Diamond I",
    "pbMs": 562225,
-   "avgMs": 783441,
-   "completions": 126
+   "avgMs": 782526,
+   "completions": 127
   },
   {
    "name": "TitanPlayz",
@@ -55,11 +55,11 @@
    "name": "aBrayz",
    "uuid": "13935918adec4d35b7e3c5515d8e719c",
    "uni": "USYD",
-   "elo": 1395,
+   "elo": 1393,
    "tier": "Emerald II",
    "pbMs": 603091,
-   "avgMs": 876331,
-   "completions": 75
+   "avgMs": 875426,
+   "completions": 76
   },
   {
    "name": "KrazEMinecraft",
