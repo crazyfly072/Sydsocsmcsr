@@ -1,115 +1,115 @@
 {
- "updated": 1798743633244,
+ "updated": 1798762784179,
  "rows": [
   {
    "name": "crazyfly072",
    "uuid": "f493a0cfc7c841b98178c381c1f44e67",
    "uni": "UNSW",
-   "elo": 1570,
-   "tier": "Diamond I",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 562225,
-   "avgMs": 783039,
-   "completions": 128
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "TitanPlayz",
    "uuid": "48ebb85620f348a6a1ae8ee65b5dc4d6",
    "uni": "UNSW",
-   "elo": 916,
-   "tier": "Gold I",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 1010245,
-   "avgMs": 1332216,
-   "completions": 4
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "KnowerMeh",
    "uuid": "47f8c678105c4190a3a6fc8799b54949",
    "uni": "UNSW",
-   "elo": 1534,
-   "tier": "Diamond I",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 584484,
-   "avgMs": 891160,
-   "completions": 42
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "KithyKithKith",
    "uuid": "68a01195761d4fcc9d4a6568e1e344d0",
    "uni": "UNSW",
-   "elo": 904,
-   "tier": "Gold I",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 1133386,
-   "avgMs": 1623745,
-   "completions": 30
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "Olkebex",
    "uuid": "2aff854a53ca47eba848efc56dc1bd68",
    "uni": "USYD",
-   "elo": 1445,
-   "tier": "Emerald III",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 488905,
-   "avgMs": 812948,
-   "completions": 186
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "aBrayz",
    "uuid": "13935918adec4d35b7e3c5515d8e719c",
    "uni": "USYD",
-   "elo": 1353,
-   "tier": "Emerald II",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 603091,
-   "avgMs": 875426,
-   "completions": 76
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "KrazEMinecraft",
    "uuid": "71ea936ed70a4d188a1fa637134d1a4b",
    "uni": "UTS",
-   "elo": 1505,
-   "tier": "Diamond I",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 589767,
-   "avgMs": 796639,
-   "completions": 105
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "Turtle575",
    "uuid": "1582a5fab6b2436e8ddb351cc441a9d2",
    "uni": "UTS",
-   "elo": 1515,
-   "tier": "Diamond I",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 618885,
-   "avgMs": 852972,
-   "completions": 29
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "Erroot",
    "uuid": "920cbab1e50e4f7ea6b89241d7760820",
    "uni": "UNSW",
-   "elo": 579,
-   "tier": "Coal III",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 1415029,
-   "avgMs": 1838070,
-   "completions": 2
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "Acrozena",
    "uuid": "17e58b7643ca447992e5d8996da4796f",
    "uni": "USYD",
-   "elo": 911,
-   "tier": "Gold I",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 750600,
-   "avgMs": 1145074,
-   "completions": 113
+   "avgMs": null,
+   "completions": 0
   },
   {
    "name": "jomshh",
    "uuid": "7504bfd445dd41d99c9f156c735e5889",
    "uni": "UNSW",
-   "elo": 1141,
-   "tier": "Gold III",
+   "elo": null,
+   "tier": "Unranked",
    "pbMs": 701215,
-   "avgMs": 963115,
-   "completions": 55
+   "avgMs": null,
+   "completions": 0
   }
  ]
 }
