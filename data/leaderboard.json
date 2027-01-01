@@ -1,12 +1,12 @@
 {
- "updated": 1798762784179,
+ "updated": 1798788247602,
  "rows": [
   {
    "name": "crazyfly072",
    "uuid": "f493a0cfc7c841b98178c381c1f44e67",
    "uni": "UNSW",
-   "elo": null,
-   "tier": "Unranked",
+   "elo": 1408,
+   "tier": "Emerald III",
    "pbMs": 562225,
    "avgMs": null,
    "completions": 0
